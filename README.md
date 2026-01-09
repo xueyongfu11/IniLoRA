@@ -1,5 +1,11 @@
-# IniLoRA
+# IniLoRA: Optimizing Fine-Tuning through Advanced Initialization
+Strategies for Low-Rank Adaptation
+The rapid development of parameter-efficient fine-tuning methods has noticeably improved the efficiency of adapting large language models. Among these, LoRA has gained widespread popularity due to its strong balance of effectiveness and parameter efficiency. However, LoRA relies on initializing two low-rank matrices whose product is zero, which limits its ability to effectively activate and leverage the original model weights—creating a potential bottleneck for optimal performance. To address this limitation, we propose \mbox{\textbf{IniLoRA}}, a novel initialization strategy that initializes the low-rank matrices to closely approximate the original model weights. Experimental results indicate that IniLoRA achieves better performance than LoRA across a range of models and tasks. Additionally, we introduce two variants, IniLoRA-$\alpha$ and IniLoRA-$\beta$, both leveraging distinct initialization methods to enhance performance further.
 
+![IniLoRA](./assets/IniLoRA.png)
+![performance_on_glue](./assets/performance_on_glue.png)
+![performance_on_gsm8k_mmlu](./assets/performance_on_gsm8k_mmlu.png)
+![IniLoRA_alpha_beta](./assets/IniLoRA_alpha_beta.png)
 
 ## IniLoRA Method
 
